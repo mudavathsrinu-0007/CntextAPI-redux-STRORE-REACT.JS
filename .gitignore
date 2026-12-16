@@ -1,0 +1,20 @@
+# Dependencies and build outputs
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+
+# Internal agent runtime hooks
+.github/modernize/
+
+# Separate nested practice repositories
+react router/
+github practice/
